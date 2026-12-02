@@ -1,0 +1,1 @@
+import{h as e}from"./colors-TfpS0wk2.js";import{t}from"./enterprise-plan-BE7zvSr7.js";import{t as n}from"./pro-plan-Co8AvJvy.js";function r(){return!n()&&!t()&&e()}export{r as t};

@@ -1,0 +1,1 @@
+import{S as e,Wn as t,c as n,wr as r}from"./colors-TfpS0wk2.js";import{i}from"./CustomField-CPofmc-H.js";function a(){let[a]=r(),o=t(),{dateFormat:s}=e(),c=o?.custom_fields;return(e,t)=>{if(c&&c[e]){let r=c[e];if(r?.split(`|`)[1]===i.Date&&t)return n(t,s);if(r?.split(`|`)[1]===i.Switch)return a(t==`yes`||t==`true`||t==`1`?`yes`:`no`)}return t}}export{a as t};

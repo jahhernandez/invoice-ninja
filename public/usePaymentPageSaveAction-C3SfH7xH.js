@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./react-Augu_vA3.js";import{mr as n,pr as r}from"./colors-TfpS0wk2.js";var i=e(t(),1),a=n(null);function o(e,t=[]){let n=r(a);(0,i.useEffect)(()=>(n(e),()=>n(null)),t)}export{o as n,a as t};

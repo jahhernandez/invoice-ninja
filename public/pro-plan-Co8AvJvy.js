@@ -1,0 +1,1 @@
+import{_ as e}from"./colors-TfpS0wk2.js";import{t}from"./store-Cne4lApr.js";function n(){return e()?!0:t.getState().companyUsers.api?.[t.getState().companyUsers.currentIndex]?.account.plan===`pro`}export{n as t};

@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./jsx-runtime-CTknu7_t.js";import{wr as n}from"./colors-TfpS0wk2.js";import{t as r}from"./Badge-C9CROl-S.js";var i=e(t(),1);function a({isTaxExempt:e}){let[t]=n();return e?(0,i.jsx)(r,{variant:`orange`,children:t(`tax_exempt`)}):null}export{a as t};

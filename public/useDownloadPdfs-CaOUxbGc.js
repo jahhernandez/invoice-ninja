@@ -1,0 +1,1 @@
+import{C as e,u as t,w as n,wi as r}from"./colors-TfpS0wk2.js";function i({entity:i}){let a=r();return r=>{r.length&&(n.processing(),a.fetchQuery({queryKey:[`/api/v1/${i}s/bulk`],queryFn:()=>e(`POST`,t(`/api/v1/${i}s/bulk`),{action:`bulk_download`,ids:r}).then(e=>(n.success(`downloaded_entities`),e))}))}}export{i as t};

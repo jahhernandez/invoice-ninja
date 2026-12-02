@@ -1,0 +1,1 @@
+import{mr as e}from"./colors-TfpS0wk2.js";var t=e(void 0),n=e(void 0);export{n,t};
