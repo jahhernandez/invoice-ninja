@@ -1,0 +1,1 @@
+import{Wn as e}from"./colors-TfpS0wk2.js";function t(){return e()?.settings.e_invoice_type===`VERIFACTU`}export{t};

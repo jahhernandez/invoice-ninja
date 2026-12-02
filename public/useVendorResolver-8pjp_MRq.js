@@ -1,0 +1,1 @@
+import{C as e,u as t,wi as n}from"./colors-TfpS0wk2.js";function r(){let r=n();return{find:n=>r.fetchQuery({queryKey:[`/api/v1/vendors`,n],queryFn:()=>e(`GET`,t(`/api/v1/vendors/:id`,{id:n})).then(e=>e.data.data),staleTime:1/0})}}export{r as t};

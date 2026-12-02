@@ -1,0 +1,1 @@
+import{gr as e}from"./colors-TfpS0wk2.js";import{o as t}from"./company-users-CKp2A9z4.js";function n(){let n=e();return(e,r)=>{n(t({object:`company`,property:`settings.${e}`,value:r}))}}export{n as t};

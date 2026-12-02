@@ -1,0 +1,1 @@
+import{C as e,qr as t,u as n}from"./colors-TfpS0wk2.js";function r(){let{data:r}=t({queryKey:[`/api/v1/designs`,`?template=true&status=active&sort=name|asc`],queryFn:()=>e(`GET`,n(`/api/v1/designs?template=true&status=active&sort=name|asc`)).then(e=>e.data.data),staleTime:1/0});return{shouldBeVisible:r!==void 0&&r.length>0}}export{r as t};
