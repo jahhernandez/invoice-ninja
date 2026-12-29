@@ -1,0 +1,1 @@
+import{$i as e,Ks as t,ls as n,zi as r}from"./bundle.CQNtb30Y.js";import{i}from"./CustomField-isB0A86n.js";function a(){let[a]=t(),o=n(),{dateFormat:s}=e(),c=o?.custom_fields;return(e,t)=>{if(c&&c[e]){let n=c[e];if(n?.split(`|`)[1]===i.Date&&t)return r(t,s);if(n?.split(`|`)[1]===i.Switch)return a(t==`yes`||t==`true`||t==`1`?`yes`:`no`)}return t}}export{a as t};

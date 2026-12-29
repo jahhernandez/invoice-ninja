@@ -1,1 +1,0 @@
-import{n as e}from"./useHasPermission-FJDxuXxG.js";function t(){let t=e();return(e,n)=>!t(`view_${e}`,n)&&!t(`edit_${e}`,n)}export{t};

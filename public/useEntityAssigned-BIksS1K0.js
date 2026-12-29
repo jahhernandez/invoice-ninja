@@ -1,0 +1,1 @@
+import{Ai as e,ns as t}from"./bundle.CQNtb30Y.js";function n(){let n=t(),{isAdmin:r,isOwner:i}=e();return(e,t)=>{if(t)return!!(n&&e&&e.user_id===n.id)||r||i;let a=n&&e&&`assigned_user_id`in e&&e.assigned_user_id===n.id;return!!(n&&e&&(e.user_id===n.id||a||r||i))}}export{n as t};

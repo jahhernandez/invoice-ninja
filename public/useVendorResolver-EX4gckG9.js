@@ -1,0 +1,1 @@
+import{Vi as e,ea as t,pc as n}from"./bundle.CQNtb30Y.js";function r(){let r=n();return{find:n=>r.fetchQuery({queryKey:[`/api/v1/vendors`,n,`locations`],queryFn:()=>t(`GET`,e(`/api/v1/vendors/:id?include=locations`,{id:n})).then(e=>e.data.data),staleTime:1/0})}}export{r as t};

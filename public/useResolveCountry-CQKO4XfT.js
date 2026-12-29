@@ -1,1 +1,0 @@
-import{t as e}from"./useCountries-BW5J9kP1.js";function t(){let t=e();return e=>t.find(t=>t.id==e)}export{t};

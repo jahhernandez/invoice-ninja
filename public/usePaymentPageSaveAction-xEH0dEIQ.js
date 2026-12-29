@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{Es as t,Ts as n,gc as r}from"./bundle.CQNtb30Y.js";var i=e(r(),1),a=t(null);function o(e,t=[]){let r=n(a);(0,i.useEffect)(()=>(r(e),()=>r(null)),t)}export{o as n,a as t};

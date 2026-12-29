@@ -1,0 +1,1 @@
+import{di as e,zs as t}from"./bundle.CQNtb30Y.js";function n(){let n=t();return(t,r)=>{n(e({object:`company`,property:`settings.${t}`,value:r}))}}export{n as t};

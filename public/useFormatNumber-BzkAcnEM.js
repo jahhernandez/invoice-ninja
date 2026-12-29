@@ -1,0 +1,1 @@
+import{n as e}from"./useFormatMoney-BuDcY7yn.js";import{ls as t}from"./bundle.CQNtb30Y.js";import{t as n}from"./useResolveCurrency-xy5_iRy7.js";function r(){let r=n(),i=t();return t=>{let n=r(i?.settings.currency_id);return n?e.formatValue(isNaN(Number(t))?0:t,n):t}}export{r as t};

@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{ai as t,mc as n}from"./bundle.CQNtb30Y.js";var r=e(t(),1),i=e(n(),1);function a({children:e,className:t}){return(0,i.jsx)(`div`,{className:(0,r.default)(`inline-flex items-center space-x-2`,t),children:e})}export{a as t};

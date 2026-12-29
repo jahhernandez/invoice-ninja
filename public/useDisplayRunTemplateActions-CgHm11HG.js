@@ -1,0 +1,1 @@
+import{Vi as e,Ys as t,ea as n}from"./bundle.CQNtb30Y.js";function r(){let{data:r}=t({queryKey:[`/api/v1/designs`,`?template=true&status=active&sort=name|asc`],queryFn:()=>n(`GET`,e(`/api/v1/designs?template=true&status=active&sort=name|asc`)).then(e=>e.data.data),staleTime:1/0});return{shouldBeVisible:r!==void 0&&r.length>0}}export{r as t};

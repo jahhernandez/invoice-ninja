@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{Is as t,Ls as n,mc as r}from"./bundle.CQNtb30Y.js";import{t as i}from"./Form-B4eKHOZ5.js";var a=e(r(),1);function o(){let{id:e}=n(),{vendor:r,setVendor:o,contacts:s,setContacts:c,errors:l}=t();return r?(0,a.jsx)(i,{vendor:r,setVendor:o,errors:l,contacts:s,setContacts:c,page:e?`edit`:`create`}):null}export{o as default};

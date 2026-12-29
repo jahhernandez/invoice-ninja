@@ -1,0 +1,1 @@
+import{Vi as e,ea as t,pc as n,ta as r}from"./bundle.CQNtb30Y.js";function i({entity:i}){let a=n();return n=>{n.length&&(r.processing(),a.fetchQuery({queryKey:[`/api/v1/${i}s/bulk`],queryFn:()=>t(`POST`,e(`/api/v1/${i}s/bulk`),{action:`bulk_download`,ids:n}).then(e=>(r.success(`downloaded_entities`),e))}))}}export{i as t};

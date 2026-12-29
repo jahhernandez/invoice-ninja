@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{Is as t,mc as n}from"./bundle.CQNtb30Y.js";import{t as r}from"./StepNotes-C4NAWSmD.js";var i=e(n(),1);function a(){let{wizard:e}=t();return(0,i.jsx)(r,{wizard:e})}export{a as default};

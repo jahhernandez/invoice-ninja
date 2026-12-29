@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{Os as t}from"./bundle.CQNtb30Y.js";import{t as n}from"./utc-CR6i3idi.js";var r=e(t(),1),i=e(n(),1);r.default.extend(i.default);function a(e,t){return e===0||e===``||e===void 0?``:typeof e==`number`?r.default.unix(e).utc().format(t):(0,r.default)(e).utc().format(t)}export{a as t};

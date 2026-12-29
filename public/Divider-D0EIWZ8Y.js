@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{Ni as t,ai as n,mc as r}from"./bundle.CQNtb30Y.js";var i=e(n(),1),a=e(r(),1);function o(e){let n=t();return(0,a.jsx)(`div`,{style:{borderColor:e.borderColor||n.$21},className:(0,i.default)(`border-b`,{"pt-6 mb-4 border-b":!e.withoutPadding},e.className??``)})}export{o as t};

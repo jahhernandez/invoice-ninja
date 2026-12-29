@@ -1,0 +1,1 @@
+import{Ji as e,bt as t}from"./bundle.CQNtb30Y.js";function n(){return e()?!0:t.getState().companyUsers.api?.[t.getState().companyUsers.currentIndex]?.account.plan===`pro`}export{n as t};

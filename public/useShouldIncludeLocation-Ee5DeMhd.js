@@ -1,0 +1,1 @@
+import{Vo as e}from"./bundle.CQNtb30Y.js";function t(t){return!!e()?.react_table_columns?.[t]?.includes(`location`)}export{t};

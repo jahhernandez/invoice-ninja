@@ -1,0 +1,1 @@
+import{Ks as e,ls as t}from"./bundle.CQNtb30Y.js";import{n}from"./CustomField-isB0A86n.js";function r(r){let[i]=e(),a=t()?.custom_fields,{entity:o}=r,s=[];if(a)for(let e=1;e<5;e++){let t=a[o+e.toString()]?n(a[o+e.toString()]).label():i(`custom${e.toString()}`);s.push(t)}return s}export{r as t};

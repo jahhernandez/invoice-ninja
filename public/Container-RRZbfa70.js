@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{t}from"./Breadcrumbs-DacC4HZh.js";import{mc as n}from"./bundle.CQNtb30Y.js";var r=e(n(),1);function i(e){return(0,r.jsxs)(`div`,{className:`flex justify-center`,children:[(0,r.jsx)(t,{pages:e.breadcrumbs}),(0,r.jsx)(`div`,{className:`container max-w-3xl space-y-6 ${e.className}`,children:e.children})]})}export{i as t};

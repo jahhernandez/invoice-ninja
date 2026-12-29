@@ -1,0 +1,1 @@
+import{Ks as e}from"./bundle.CQNtb30Y.js";function t(){return`#${Math.floor(Math.random()*0xffffff).toString(16).padStart(6,`0`)}`}var n=()=>{let[t]=e();return e=>{if(!e?.includes(`,`))return;let n=t(`commas_not_allowed`);return{message:n,errors:{name:[n]}}}};export{t as n,n as t};

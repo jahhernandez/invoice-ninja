@@ -1,0 +1,1 @@
+import{vn as e}from"./bundle.CQNtb30Y.js";function t(){let t=e();return e=>t.find(t=>t.id==e)}export{t};

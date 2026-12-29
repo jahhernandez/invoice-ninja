@@ -1,0 +1,1 @@
+import{ls as e}from"./bundle.CQNtb30Y.js";function t(){let t=e();return e=>!e.invoice_id||!t?.invoice_task_lock}export{t};

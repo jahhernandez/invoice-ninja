@@ -1,0 +1,1 @@
+import{ls as e}from"./bundle.CQNtb30Y.js";function t(){return e()?.settings.e_invoice_type===`VERIFACTU`}export{t};
