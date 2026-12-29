@@ -96,7 +96,9 @@ jobs:
               source = file.read_text()
               for item in re.finditer(r"white_label_button", source):
                   preceding = source[max(0, item.start() - 1200):item.start()]
-                  assert "!1&&(0," in preceding and "hidden sm:inline-flex" in preceding, file.name
+                  if "hidden sm:inline-flex" not in preceding:
+                      continue  # inlined translation dictionary entry, not a component control
+                  assert "!1&&(0," in preceding, file.name
                   checks += 1
           assert checks, "Could not locate the React purchase control"
           PY
